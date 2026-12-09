@@ -25,6 +25,7 @@ vim.lsp.enable({
   'basedpyright',
   'lua_ls',
   'nixd',
+  'pyrefly',
   'ruff',
   'rust_analyzer',
   'ty',
