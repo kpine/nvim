@@ -48,6 +48,9 @@ vim.opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
 vim.o.completeopt = 'menuone,noselect,fuzzy,nosort'
 vim.opt.shortmess:append('c')
 
+-- Per-project config: run a trusted .nvim.lua from the working directory (see :help 'exrc')
+vim.o.exrc = true
+
 -- Mouse
 vim.o.mouse = 'a'
 -- Wait this long (ms) for the rest of a multi-key mapping, e.g. <leader>s vs <leader>sg
