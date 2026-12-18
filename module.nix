@@ -69,19 +69,32 @@ _inputs:
           beancount
           comment
           diff
+          dot
           dockerfile
+          editorconfig
+          git_config
+          git_rebase
+          gitattributes
+          gitcommit
+          gitignore
+          html
           http
           javascript
+          jjdescription
           json
           just
           lua # bundled with Neovim, but nvim-treesitter's queries add comment/luadoc injections
           # markdown # included by default
           # markdown_inline # included by default
           nix
+          proto
           python
           rust
           toml
           typescript
+          vhs
+          # vim # included by default
+          # vimdoc # included by default
           yaml
         ]
       ))
